@@ -1,8 +1,11 @@
 1. Cloud Computing
 Cloud computing delivers computing services such as storage, servers, and software over the internet instead of relying only on local hardware.
+Everyday Example: Storing phone photos and class documents on Google Drive so you can open them from a laptop.
 
 2. Version Control
 Version control tracks changes made to files over time so you can review past edits or restore earlier versions when needed.
+Everyday Example: Viewing the version history of a document to see what text was added or changed in an earlier draft.
 
 3. Computer Networks
 A computer network connects multiple devices so they can share data, files, and internet access with one another.
+Everyday Example: Connecting a smartphone, laptop, and smart TV to the same home Wi-Fi router to browse the web.
